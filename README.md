@@ -3,7 +3,7 @@
 </div>
 
 # about me
-\> i am a software engineer @ kw creators, and a developer @ hydroficient. <br>
+\> i am a software engineer @ kw creators, and a musician.<br>
 \> i am a third year of my bachelor of arts in computer science @ york university.<br>
 \> i am spending my winter 2027 as a software tester at ontario public service!<br>
 \> i spent my summer 2026 developing at the legislative assembly of ontario!<br>
